@@ -1,0 +1,32 @@
+# Hi, I'm Alex
+
+I design and build modern websites that improve CRO, user experience, loading speed, and SEO. 15+ years in web development, web design, UI/UX, and SEO. Top Rated Plus on Upwork.
+
+I help businesses create new websites or redesign existing ones with a conversion-focused structure, clear messaging, strong UI/UX, and a long-term white-hat SEO strategy.
+
+[Upwork profile](https://www.upwork.com/freelancers/alexr2) · [Ahrefs SEO certificate](https://ahrefs.com/academy/certificate/9f20645781b046938b0bb6732336a2e2)
+
+## Code by platform
+
+| Platform | Repository | What it does |
+| --- | --- | --- |
+| WordPress | [wordpress-site-essentials](https://github.com/WebDesignJam1/wordpress-site-essentials) | Plugin: branded login, head cleanup, schema |
+| WooCommerce | [woocommerce-free-shipping-bar](https://github.com/WebDesignJam1/woocommerce-free-shipping-bar) | Plugin: progress to free shipping, based on the shipping zone |
+| Shopify | [shopify-theme-sections](https://github.com/WebDesignJam1/shopify-theme-sections) | FAQ, before and after slider, free shipping bar |
+| Webflow | [webflow-cms-filter](https://github.com/WebDesignJam1/webflow-cms-filter) | Search, filters and sorting for Collection Lists |
+| Squarespace | [squarespace-snippets](https://github.com/WebDesignJam1/squarespace-snippets) | FAQ schema and a table of contents for 7.1 |
+| Wix | [wix-velo-catalog-filter](https://github.com/WebDesignJam1/wix-velo-catalog-filter) | Catalog search with a backend query |
+| Framer | [framer-components](https://github.com/WebDesignJam1/framer-components) | Image compare and count up in TypeScript |
+| HubSpot | [hubspot-cms-modules](https://github.com/WebDesignJam1/hubspot-cms-modules) | FAQ and pricing table modules |
+| BigCommerce | [bigcommerce-free-shipping-bar](https://github.com/WebDesignJam1/bigcommerce-free-shipping-bar) | Stencil component on the Storefront Cart API |
+| Magento 2 | [magento2-free-shipping-bar](https://github.com/WebDesignJam1/magento2-free-shipping-bar) | Module that works with full page cache |
+| Drupal | [drupal-faq-schema](https://github.com/WebDesignJam1/drupal-faq-schema) | FAQ block with structured data |
+| Any platform | [site-migration-toolkit](https://github.com/WebDesignJam1/site-migration-toolkit) | Builds and checks 301 redirects for a migration |
+
+## Live websites
+
+- WordPress: [solidwatts.ch](https://www.solidwatts.ch/), [cliniquedentairegranby.com](https://cliniquedentairegranby.com/), [waybackburgers.com](https://waybackburgers.com/), [bastidasarchitecture.com](https://bastidasarchitecture.com/en/)
+- Shopify: [bijouxindiscrets.com](https://www.bijouxindiscrets.com/), [raakachocolate.com](https://www.raakachocolate.com/), [wearemammas.com](https://wearemammas.com/)
+- Webflow + Shopify: [anotherdimensionart.com](https://anotherdimensionart.com/)
+
+Need help with a website? Please [message me on Upwork](https://www.upwork.com/freelancers/alexr2).
