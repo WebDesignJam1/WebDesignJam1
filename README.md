@@ -29,4 +29,11 @@ I help businesses create new websites or redesign existing ones with a conversio
 - Shopify: [bijouxindiscrets.com](https://www.bijouxindiscrets.com/), [raakachocolate.com](https://www.raakachocolate.com/), [wearemammas.com](https://wearemammas.com/)
 - Webflow + Shopify: [anotherdimensionart.com](https://anotherdimensionart.com/)
 
-Need help with a website? I'd be happy to help with web design, redesign, web development, SEO, GEO, Google Ads, Facebook Ads, logo design, CRO (conversion rate optimization), theme customization, and more. Please [message me on Upwork](https://www.upwork.com/freelancers/alexr2).
+## Need help with a website?
+
+I'd be happy to help with web design, redesign, web development, SEO, GEO, Google Ads, Facebook Ads, logo design, CRO (conversion rate optimization), theme customization, and more.
+
+- CMS: WordPress (Elementor, Bricks, WPBakery, Gutenberg, Beaver Builder), Webflow, Squarespace, HubSpot, Framer, Wix, Weebly
+- E-commerce: Shopify, WooCommerce, BigCommerce, Magento, OpenCart, Zen Cart, osCommerce
+
+Please [message me on Upwork](https://www.upwork.com/freelancers/alexr2).
