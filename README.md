@@ -1,6 +1,7 @@
 # Hi, I'm Alex
 
-I design and build modern websites that improve CRO, user experience, loading speed, and SEO. 15+ years in web development, web design, UI/UX, and SEO. Top Rated Plus on Upwork.
+I design and build modern websites that improve CRO, user experience, loading speed, and SEO. 
+15+ years in web development, web design, UI/UX, and SEO. Top Rated Plus on Upwork.
 
 I help businesses create new websites or redesign existing ones with a conversion-focused structure, clear messaging, strong UI/UX, and a long-term white-hat SEO strategy.
 
