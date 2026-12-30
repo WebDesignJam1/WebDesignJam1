@@ -31,7 +31,7 @@ I help businesses create new websites or redesign existing ones with a conversio
 
 ## Need help with a website?
 
-I'd be happy to help with web design, redesign, web development, SEO, GEO, Google Ads, Facebook Ads, logo design, CRO (conversion rate optimization), theme customization, and more.
+I'd be happy to help with web design, redesign, web development, mobile app design, mobile app development, AI integration, SEO, GEO, Google Ads, Facebook Ads, logo design, CRO (conversion rate optimization), theme customization, and more.
 
 - CMS: WordPress (Elementor, Bricks, WPBakery, Gutenberg, Beaver Builder), Webflow, Squarespace, HubSpot, Framer, Wix, Weebly
 - E-commerce: Shopify, WooCommerce, BigCommerce, Magento, OpenCart, Zen Cart, osCommerce
