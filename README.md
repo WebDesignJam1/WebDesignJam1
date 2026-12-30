@@ -25,7 +25,7 @@ I help businesses create new websites or redesign existing ones with a conversio
 
 ## Live websites
 
-- WordPress: [solidwatts.ch](https://www.solidwatts.ch/), [cliniquedentairegranby.com](https://cliniquedentairegranby.com/), [waybackburgers.com](https://waybackburgers.com/), [bastidasarchitecture.com](https://bastidasarchitecture.com/en/)
+- WordPress: [solidwatts.ch](https://www.solidwatts.ch/), [cliniquedentairegranby.com](https://cliniquedentairegranby.com/), [gmpexperience.com](https://gmpexperience.com/)
 - Shopify: [bijouxindiscrets.com](https://www.bijouxindiscrets.com/), [raakachocolate.com](https://www.raakachocolate.com/), [wearemammas.com](https://wearemammas.com/)
 - Webflow + Shopify: [anotherdimensionart.com](https://anotherdimensionart.com/)
 
