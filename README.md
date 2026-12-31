@@ -1,4 +1,4 @@
-# Web Developer and Designer | WordPress, Webflow, Shopify, SEO
+# WordPress, Webflow, Shopify, Squarespace, BigCommerce, SEO, Ads
 
 I'm Alex. I design and build websites that load fast, are easy to use, and turn visitors into customers.
 
